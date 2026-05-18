@@ -1,0 +1,4 @@
+LK_URL = "wss://k.splus.ir:8446"
+SOCKS5_HOST = "0.0.0.0"
+SOCKS5_PORT = 1080
+CHUNK_SIZE = 4000

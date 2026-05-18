@@ -1,0 +1,2 @@
+livekit==0.11.1
+certifi
